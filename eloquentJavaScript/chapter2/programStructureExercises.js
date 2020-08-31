@@ -8,4 +8,19 @@ function triangleLoop(n) {
   }
 }
 
-triangleLoop(15)
+// Chessboard
+
+function chessboard(dimensions) {
+  let grid = "";
+  for (let i = 1; i <= dimensions; i++) {
+    for (j = 1; j <= dimensions; j++) {
+      if ((j % 2 === 1 && i % 2 === 1) || (j % 2 === 0 && i % 2 === 0)) {
+        grid += " "
+      } else grid += "#"
+    }
+    grid += "\n"
+  }
+  console.log(grid)
+}
+
+chessboard(10)
