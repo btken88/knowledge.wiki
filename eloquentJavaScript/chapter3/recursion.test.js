@@ -1,3 +1,5 @@
+const isEven = require('./recursion')
+
 test('should return true when even', () => {
   expect(isEven(6)).toBe(true)
 })
