@@ -18,9 +18,7 @@ function chessboard(dimensions) {
         grid += " "
       } else grid += "#"
     }
-    grid += "\n"
+    if (i < dimensions) grid += "\n"
   }
-  console.log(grid)
+  return grid
 }
-
-chessboard(10)
