@@ -1,11 +1,11 @@
 // Looping a Triangle
 
-function triangleLoop() {
+function triangleLoop(n) {
   let string = ""
-  for (let i = 0; i < 7; i++) {
+  for (let i = 0; i < n; i++) {
     string += '#';
     console.log(string)
   }
 }
 
-triangleLoop()
+triangleLoop(15)
